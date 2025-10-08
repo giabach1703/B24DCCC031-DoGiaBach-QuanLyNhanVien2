@@ -1,0 +1,5 @@
+package QuanLyNhanVien2;
+
+public interface Programmer {
+    public void code();
+}
